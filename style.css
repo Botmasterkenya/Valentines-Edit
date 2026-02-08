@@ -181,7 +181,7 @@ h1 {
 
 @media (max-width: 600px) {
   .button-area {
-    min-height: 180px;
+    min-height: 240px;
   }
 
   .btn {
@@ -189,7 +189,4 @@ h1 {
     max-width: 260px;
   }
 
-  .spawned {
-    position: relative;
-  }
 }
