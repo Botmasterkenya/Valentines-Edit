@@ -1,12 +1,13 @@
 const yesLabels = [
   "Yes 💖",
-  "Yes but shy 🥹",
-  "Obviously yes 😌",
-  "Okay fine YES 😭",
-  "Yes please 💕",
-  "Absolutely! 💘",
-  "You win, yes 😅",
-  "YES x100 💗",
+  "Really Really 🥹",
+  "Khai woishee 😭",
+  "Please ama unataka nilie😭",
+  "Just say yes 💕",
+  "please baby 💘",
+  "Ntakua Mrussia basi 😅",
+  "Ntakubaiya GLE 💗",
+   "Ntakupeleka kwa mchawi hayaee 😆",
 ];
 
 const buttonArea = document.getElementById("buttonArea");
