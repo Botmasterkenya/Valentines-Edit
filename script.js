@@ -39,8 +39,8 @@ const celebrate = () => {
   document.body.innerHTML = `
     <main class="page">
       <section class="card success">
-        <h2>YAY!! I knew it 🥰</h2>
-        <p>Happy Valentine’s Day 💘</p>
+        <h2>Nilijua tu 🥰</h2>
+        <p>Happy Valentine’s Day Nakupenda💘</p>
       </section>
       <div class="floating-hearts" id="floatingHearts"></div>
     </main>
